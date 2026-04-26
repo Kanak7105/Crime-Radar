@@ -9,7 +9,7 @@
 
 /* Heading (Update Photo) */
 .MuiTypography-root {
-  color: #6a1b9a; /* Deep purple */
+  color: var(--primary); /* Deep #4318ff */
   margin-bottom: 20px;
   font-size: 2.5rem;
   font-weight: bold;
@@ -24,11 +24,11 @@
 
 /* Upload Button styling */
 .uploadbutton {
-  background-color: #6a1b9a !important; /* Deep purple */
+  background-color: var(--primary) !important; /* Deep #4318ff */
   color: white !important;
   padding: 12px 24px;
   font-size: 1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   text-transform: none;
   transition: background-color 0.3s ease;
   display: flex;
@@ -39,18 +39,18 @@
   margin-bottom: 10px; /* Space between the buttons */
 }
 
-/* Smooth hover effect with slightly darker purple */
+/* Smooth hover effect with slightly darker #4318ff */
 .uploadbutton:hover {
-  background-color: #5a148a !important; /* Slightly darker purple */
+  background-color: var(--primary) !important; /* Slightly darker #4318ff */
 }
 
 /* Submit Button (Update) */
 .submitbutton {
-  background-color: #6a1b9a !important; /* Deep purple */
+  background-color: var(--primary) !important; /* Deep #4318ff */
   color: white !important;
   padding: 12px 24px;
   font-size: 1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   text-transform: none;
   transition: background-color 0.3s ease;
   margin-top: 0; /* No extra space here */
@@ -58,7 +58,7 @@
 
 /* Same hover effect for submit button */
 .submitbutton:hover {
-  background-color: #5a148a !important; /* Slightly darker purple */
+  background-color: var(--primary) !important; /* Slightly darker #4318ff */
 }
 
 /* Hidden input for file upload */

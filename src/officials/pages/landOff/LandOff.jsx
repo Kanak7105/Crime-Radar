@@ -38,7 +38,7 @@ const LandOff = () => {
               variant="h3"
               fontWeight="bold"
               sx={{
-                background: "linear-gradient(45deg, #800080, #DA70D6)", // Dark to light purple
+                background: "linear-gradient(45deg, #4318ff, #DA70D6)", // Dark to light #4318ff
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
               }}

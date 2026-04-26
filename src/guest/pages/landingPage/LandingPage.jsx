@@ -10,7 +10,7 @@
 //         justifyContent: "center",
 //         alignItems: "center",
 //         height: "50vh",
-//         background: "linear-gradient(to bottom, #d1c4e9, #b39ddb)",
+//         background: "linear-gradient(to bottom, #e9e3ff, #b39ddb)",
 //         color: "white",
 //         textAlign: "left",
 //         padding: "20px",
@@ -77,7 +77,7 @@ const CrimeRadar = () => {
           height: "60vh",
           position: "relative",
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1579546929518-9e396f3cc809')", // Replace with your preferred image
+            "url('/crime_radar_hero_bg.png')", // High-tech generated radar background
           backgroundSize: "cover",
           backgroundPosition: "center",
           textAlign: "center",
@@ -164,7 +164,7 @@ const CrimeRadar = () => {
       {/* Section 3 - Contact Us (Dark Theme) */}
       <Box
         sx={{
-          backgroundColor: "#555555", // Dark background
+          backgroundColor: "rgba(0, 0, 0, 0.5)", // Dark background
           padding: "50px 20px",
           textAlign: "center",
         }}
@@ -204,7 +204,7 @@ const CrimeRadar = () => {
                   color: "white",
                 }}
               >
-                amalvbabu369@gmail.com
+                kanakagrawal7105@gmail.com
               </Typography>
             </Box>
 
@@ -224,7 +224,7 @@ const CrimeRadar = () => {
                   color: "white",
                 }}
               >
-                +91 9778198974
+                +91 8602464887
               </Typography>
             </Box>
           </Box>

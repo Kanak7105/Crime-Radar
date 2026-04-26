@@ -7,7 +7,7 @@
   }
   
   h1 {
-    color: #6a1b9a; /* Deep purple */
+    color: var(--primary); /* Deep #4318ff */
     margin-bottom: 20px;
     font-size: 2.5rem;
   }
@@ -17,15 +17,15 @@
     max-width: 300px;
   }
   .MuiButton-contained {
-    background-color: #6a1b9a; /* Deep purple */
+    background-color: var(--primary); /* Deep #4318ff */
     color: white;
     padding: 10px 20px;
     font-size: 1rem;
-    border-radius: 8px;
+    border-radius: 16px;
     text-transform: none;
     transition: background-color 0.3s ease;
   }
   
   .MuiButton-contained:hover {
-    background-color: #9c27b0; /* Lighter purple on hover */
+    background-color: var(--primary); /* Lighter #4318ff on hover */
   }

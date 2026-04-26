@@ -34,7 +34,7 @@ const ChangePhoto = () => {
             return null;
         }
 
-        return data.path ? `https://symbkjfonsxphhlaifvm.supabase.co/storage/v1/object/public/CrimeMap/${data.path}` : null;
+        return data.path ? `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/CrimeMap/${data.path}` : null;
     };
     const handleSubmit = async () => {
         // Upload files first
@@ -60,7 +60,7 @@ const ChangePhoto = () => {
         <div className={styles.container}>
   <Typography
   style={{
-    color: '#6a1b9a', // Deep purple
+    color: '#4318ff', // Deep #4318ff
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',

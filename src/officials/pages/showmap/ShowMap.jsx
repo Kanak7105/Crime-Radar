@@ -37,7 +37,7 @@ const ShowMap = () => {
   }, [id]);
 
   return (
-    <LoadScript googleMapsApiKey="your-google-key">
+    <LoadScript googleMapsApiKey={import.meta.env.VITE_Maps_API_KEY}>
       <GoogleMap mapContainerStyle={containerStyle} center={crimeLocation || defaultCenter} zoom={crimeLocation ? 15 : 5}>
         {/* Render crime location marker */}
         {crimeLocation && <Marker position={crimeLocation} />}

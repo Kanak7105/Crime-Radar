@@ -7,7 +7,7 @@
   }
   
   h1 {
-    color: #6439ff;
+    color: var(--primary);
     margin-bottom: 20px;
     font-size: 2.5rem;
   }
@@ -20,7 +20,7 @@
   
   /* Style for TextField */
   .MuiOutlinedInput-root {
-    border-radius: 8px;
+    border-radius: 16px;
   }
   
   .MuiOutlinedInput-input {
@@ -28,28 +28,28 @@
   }
   
   .MuiInputLabel-outlined {
-    color: #6a1b9a; /* Deep purple */
+    color: var(--primary); /* Deep #4318ff */
   }
   
   .MuiOutlinedInput-notchedOutline {
-    border-color: #6a1b9a; /* Deep purple */
+    border-color: var(--primary); /* Deep #4318ff */
   }
   
   .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
-    border-color: #9c27b0; /* Lighter purple on hover */
+    border-color: var(--primary); /* Lighter #4318ff on hover */
   }
   
   /* Style for Button */
   .MuiButton-contained {
-    background-color: #6a1b9a; /* Deep purple */
+    background-color: var(--primary); /* Deep #4318ff */
     color: white;
     padding: 10px 20px;
     font-size: 1rem;
-    border-radius: 8px;
+    border-radius: 16px;
     text-transform: none;
     transition: background-color 0.3s ease;
   }
   
   .MuiButton-contained:hover {
-    background-color: #9c27b0; /* Lighter purple on hover */
+    background-color: var(--primary); /* Lighter #4318ff on hover */
   }

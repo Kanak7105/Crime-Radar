@@ -1,7 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --bg-color: #0f172a;
+  --surface: rgba(30, 41, 59, 0.7);
+  --surface-hover: rgba(255, 255, 255, 0.05);
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: rgba(255, 255, 255, 0.1);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --glass-blur: blur(12px);
+  --gradient-bg: radial-gradient(circle at top right, rgba(99, 102, 241, 0.15), transparent 400px),
+                 radial-gradient(circle at bottom left, rgba(168, 85, 247, 0.15), transparent 400px);
+}
+
 body {
-  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-color) !important;
+  background-image: var(--gradient-bg) !important;
+  background-attachment: fixed !important;
+  color: var(--text-main) !important;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
 }
 
 * {
-  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-main) !important;
+}
+
+/* Global inputs and buttons override to force modern look */
+.MuiButton-contained {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4) !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiButton-contained:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6) !important;
+  filter: brightness(1.1) !important;
+}
+
+.MuiOutlinedInput-root {
+  background: rgba(30, 41, 59, 0.5) !important;
+  backdrop-filter: blur(8px) !important;
+  border-radius: 12px !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-main) !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+.MuiOutlinedInput-root.Mui-focused {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2) !important;
+}
+
+.MuiInputLabel-root {
+  color: var(--text-muted) !important;
+}
+
+.MuiInputLabel-root.Mui-focused {
+  color: var(--primary) !important;
+}
+
+.MuiDataGrid-root {
+  background: var(--surface) !important;
+  backdrop-filter: var(--glass-blur) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 16px !important;
+  color: var(--text-main) !important;
+}
+
+.MuiDataGrid-cell {
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.MuiDataGrid-columnHeaders {
+  border-bottom: 1px solid var(--border) !important;
+  background: rgba(255, 255, 255, 0.02) !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Material UI Overrides for generic surfaces */
+.MuiPaper-root,
+.MuiCard-root,
+.MuiTableContainer-root,
+.MuiPopover-paper,
+.MuiDialog-paper,
+.MuiMenu-paper {
+  background: var(--surface) !important;
+  backdrop-filter: var(--glass-blur) !important;
+  color: var(--text-main) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: var(--shadow-glass) !important;
+}
+
+.MuiTableCell-root {
+  color: var(--text-main) !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.MuiList-root,
+.MuiListItem-root {
+  color: var(--text-main) !important;
+}
+
+.MuiTablePagination-root,
+.MuiTablePagination-selectIcon,
+.MuiTablePagination-actions button {
+  color: var(--text-main) !important;
 }

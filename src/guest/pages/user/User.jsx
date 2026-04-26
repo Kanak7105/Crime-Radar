@@ -103,7 +103,7 @@ const User = () => {
       return null;
     }
 
-    return data.path ? `https://symbkjfonsxphhlaifvm.supabase.co/storage/v1/object/public/CrimeMap/${data.path}` : null;
+    return data.path ? `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/CrimeMap/${data.path}` : null;
   };
 
   const handleSubmit = async () => {
@@ -188,12 +188,12 @@ const User = () => {
         sx={{
           '& .MuiOutlinedInput-root': {
             '& fieldset': { borderColor: 'gray' },
-            '&:hover fieldset': { borderColor: '#7e57c2' },
-            '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+            '&:hover fieldset': { borderColor: '#4318ff' },
+            '&.Mui-focused fieldset': { borderColor: '#4318ff' },
           },
           '& .MuiInputLabel-root': {
             color: 'gray',
-            '&.Mui-focused': { color: '#4a148c' },
+            '&.Mui-focused': { color: '#4318ff' },
           },
         }}
       />
@@ -208,12 +208,12 @@ const User = () => {
         sx={{
           '& .MuiOutlinedInput-root': {
             '& fieldset': { borderColor: 'gray' },
-            '&:hover fieldset': { borderColor: '#7e57c2' },
-            '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+            '&:hover fieldset': { borderColor: '#4318ff' },
+            '&.Mui-focused fieldset': { borderColor: '#4318ff' },
           },
           '& .MuiInputLabel-root': {
             color: 'gray',
-            '&.Mui-focused': { color: '#4a148c' },
+            '&.Mui-focused': { color: '#4318ff' },
           },
         }}
       />
@@ -232,12 +232,12 @@ const User = () => {
         sx={{
           '& .MuiOutlinedInput-root': {
             '& fieldset': { borderColor: 'gray' },
-            '&:hover fieldset': { borderColor: '#7e57c2' },
-            '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+            '&:hover fieldset': { borderColor: '#4318ff' },
+            '&.Mui-focused fieldset': { borderColor: '#4318ff' },
           },
           '& .MuiInputLabel-root': {
             color: 'gray',
-            '&.Mui-focused': { color: '#4a148c' },
+            '&.Mui-focused': { color: '#4318ff' },
           },
         }}
       />
@@ -262,12 +262,12 @@ const User = () => {
         sx={{
           '& .MuiOutlinedInput-root': {
             '& fieldset': { borderColor: 'gray' },
-            '&:hover fieldset': { borderColor: '#7e57c2' },
-            '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+            '&:hover fieldset': { borderColor: '#4318ff' },
+            '&.Mui-focused fieldset': { borderColor: '#4318ff' },
           },
           '& .MuiInputLabel-root': {
             color: 'gray',
-            '&.Mui-focused': { color: '#4a148c' },
+            '&.Mui-focused': { color: '#4318ff' },
           },
         }}
       />
@@ -283,12 +283,12 @@ const User = () => {
         sx={{
           '& .MuiOutlinedInput-root': {
             '& fieldset': { borderColor: 'gray' },
-            '&:hover fieldset': { borderColor: '#7e57c2' },
-            '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+            '&:hover fieldset': { borderColor: '#4318ff' },
+            '&.Mui-focused fieldset': { borderColor: '#4318ff' },
           },
           '& .MuiInputLabel-root': {
             color: 'gray',
-            '&.Mui-focused': { color: '#4a148c' },
+            '&.Mui-focused': { color: '#4318ff' },
           },
         }}
       />
@@ -299,7 +299,7 @@ const User = () => {
         startIcon={<CloudUploadIcon />}
         fullWidth
         className={styles.inp1}
-        sx={{ backgroundColor: '#6a1b9a' }}
+        sx={{ backgroundColor: '#4318ff' }}
         disabled={loading} // Disable while loading
       >
         Upload Proof
@@ -312,7 +312,7 @@ const User = () => {
         startIcon={<CloudUploadIcon />}
         fullWidth
         className={styles.inp1}
-        sx={{ backgroundColor: '#6a1b9a' }}
+        sx={{ backgroundColor: '#4318ff' }}
         disabled={loading} // Disable while loading
       >
         Upload Photo
@@ -324,7 +324,7 @@ const User = () => {
         fullWidth
         className={styles.inp1}
         onClick={handleSubmit}
-        sx={{ backgroundColor: '#6a1b9a' }}
+        sx={{ backgroundColor: '#4318ff' }}
         disabled={loading} // Disable button while loading
       >
         {loading ? 'Submitting...' : 'Sign Up'} {/* Show loading text */}

@@ -159,7 +159,7 @@ const PreviousCrimes = () => {
                 <TableCell align='left'>{crime.crime_details || "No details"}</TableCell>
 
                 <TableCell align='left'>
-                  <Link to={`/user/showmaptable/${crime.id}`} style={{ textDecoration: "none", color: "#0000EE" }}>View In Map</Link>
+                  <Link to={`/user/showmaptable/${crime.id}`} style={{ textDecoration: "none", color: "#4318ff" }}>View In Map</Link>
                 </TableCell>
               </TableRow>
             ))}
@@ -183,7 +183,7 @@ const PreviousCrimes = () => {
                                         {new Date(crime.created_at).toLocaleString()}
                                       </TableCell>
                   <TableCell align='left'>
-                    <Link to={`/user/showmaptable/${crime.id}`} style={{ textDecoration: "none", color: "#0000EE" }}>
+                    <Link to={`/user/showmaptable/${crime.id}`} style={{ textDecoration: "none", color: "#4318ff" }}>
                       View In Map
                     </Link>
                   </TableCell>

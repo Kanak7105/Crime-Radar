@@ -35,7 +35,7 @@ const ShowDetails = () => {
 
   if (loading)
     return (
-      <p style={{ fontSize: "18px", color: "#6a1b9a", textAlign: "center" }}>
+      <p style={{ fontSize: "18px", color: "#4318ff", textAlign: "center" }}>
         Loading...
       </p>
     );
@@ -59,16 +59,16 @@ const ShowDetails = () => {
         maxWidth: "600px",
         margin: "50px auto",
         padding: "20px",
-        border: "1px solid #e0e0e0",
-        borderRadius: "8px",
-        boxShadow: "0 4px 8px rgba(0,0,0,0.1)",
+        border: "1px solid #e2e8f0",
+        borderRadius: '16px',
+        boxShadow: '0px 18px 40px rgba(112, 144, 176, 0.12)',
         backgroundColor: "#f9f9f9",
       }}
     >
       <h2
         style={{
           textAlign: "center",
-          color: "#6a1b9a",
+          color: "#4318ff",
           fontSize: "24px",
           marginBottom: "20px",
         }}
@@ -83,16 +83,16 @@ const ShowDetails = () => {
           marginBottom: "10px",
         }}
       >
-        <AccessTimeIcon style={{ color: "#6a1b9a", marginRight: "8px" }} />
+        <AccessTimeIcon style={{ color: "#4318ff", marginRight: "8px" }} />
         <p
           style={{
             fontSize: "16px",
-            color: "#333",
+            color: "#1b254b",
             margin: 0,
             lineHeight: "1.6",
           }}
         >
-          <strong style={{ color: "#6a1b9a" }}>Time:</strong>{" "}
+          <strong style={{ color: "#4318ff" }}>Time:</strong>{" "}
           {new Date(crimeData.created_at).toLocaleString()}
         </p>
       </div>
@@ -105,16 +105,16 @@ const ShowDetails = () => {
           marginBottom: "10px",
         }}
       >
-        <PlaceIcon style={{ color: "#6a1b9a", marginRight: "8px" }} />
+        <PlaceIcon style={{ color: "#4318ff", marginRight: "8px" }} />
         <p
           style={{
             fontSize: "16px",
-            color: "#333",
+            color: "#1b254b",
             margin: 0,
             lineHeight: "1.6",
           }}
         >
-          <strong style={{ color: "#6a1b9a" }}>Location:</strong>{" "}
+          <strong style={{ color: "#4318ff" }}>Location:</strong>{" "}
           {crimeData.crime_lan}, {crimeData.crime_log}
         </p>
       </div>
@@ -127,16 +127,16 @@ const ShowDetails = () => {
           marginBottom: "10px",
         }}
       >
-        <SubjectIcon style={{ color: "#6a1b9a", marginRight: "8px" }} />
+        <SubjectIcon style={{ color: "#4318ff", marginRight: "8px" }} />
         <p
           style={{
             fontSize: "16px",
-            color: "#333",
+            color: "#1b254b",
             margin: 0,
             lineHeight: "1.6",
           }}
         >
-          <strong style={{ color: "#6a1b9a" }}>Subject:</strong>{" "}
+          <strong style={{ color: "#4318ff" }}>Subject:</strong>{" "}
           {crimeData.crime_subject}
         </p>
       </div>
@@ -149,16 +149,16 @@ const ShowDetails = () => {
           marginBottom: "10px",
         }}
       >
-        <DescriptionIcon style={{ color: "#6a1b9a", marginRight: "8px" }} />
+        <DescriptionIcon style={{ color: "#4318ff", marginRight: "8px" }} />
         <p
           style={{
             fontSize: "16px",
-            color: "#333",
+            color: "#1b254b",
             margin: 0,
             lineHeight: "1.6",
           }}
         >
-          <strong style={{ color: "#6a1b9a" }}>Details:</strong>{" "}
+          <strong style={{ color: "#4318ff" }}>Details:</strong>{" "}
           {crimeData.crime_details || "No details available"}
         </p>
       </div>

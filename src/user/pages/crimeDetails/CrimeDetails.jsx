@@ -121,12 +121,12 @@ const CrimeDetails = () => {
             sx={{
               '& .MuiOutlinedInput-root': {
                 '& fieldset': { borderColor: 'gray' },
-                '&:hover fieldset': { borderColor: '#7e57c2' },
-                '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+                '&:hover fieldset': { borderColor: '#4318ff' },
+                '&.Mui-focused fieldset': { borderColor: '#4318ff' },
               },
               '& .MuiInputLabel-root': {
                 color: 'gray',
-                '&.Mui-focused': { color: '#4a148c' },
+                '&.Mui-focused': { color: '#4318ff' },
               },
             }}
           />
@@ -147,14 +147,14 @@ const CrimeDetails = () => {
                   borderColor: 'gray',
                 },
                 '&:hover .MuiOutlinedInput-notchedOutline': {
-                  borderColor: '#7e57c2',
+                  borderColor: '#4318ff',
                 },
                 '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                  borderColor: '#4a148c',
+                  borderColor: '#4318ff',
                 },
                 '& .MuiInputLabel-root': {
                   color: 'gray',
-                  '&.Mui-focused': { color: '#4a148c' },
+                  '&.Mui-focused': { color: '#4318ff' },
                 },
               }}
             >
@@ -178,12 +178,12 @@ const CrimeDetails = () => {
             sx={{
               '& .MuiOutlinedInput-root': {
                 '& fieldset': { borderColor: 'gray' },
-                '&:hover fieldset': { borderColor: '#7e57c2' },
-                '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+                '&:hover fieldset': { borderColor: '#4318ff' },
+                '&.Mui-focused fieldset': { borderColor: '#4318ff' },
               },
               '& .MuiInputLabel-root': {
                 color: 'gray',
-                '&.Mui-focused': { color: '#4a148c' },
+                '&.Mui-focused': { color: '#4318ff' },
               },
             }}
           />
@@ -196,7 +196,7 @@ const CrimeDetails = () => {
             variant="contained"
             onClick={handleAddLocation}
             disabled={loading} // Disable while loading
-            sx={{ backgroundColor: '#6a1b9a' }}
+            sx={{ backgroundColor: '#4318ff' }}
           >
             {loading ? 'Submitting...' : 'Submit'}
           </Button>

@@ -86,7 +86,7 @@ const ShowMap = () => {
   return (
     <div>
       {/* Load the Google Maps API with the provided API key. */}
-      <LoadScript googleMapsApiKey="your-google-key">
+      <LoadScript googleMapsApiKey={import.meta.env.VITE_Maps_API_KEY}>
         {/* Render the Google Map component. */}
         <GoogleMap mapContainerStyle={containerStyle} center={center} zoom={13}>
           {/* Render markers for each crime location. */}

@@ -4,8 +4,10 @@
   justify-content: space-between; /* Space out links and avatar */
   align-items: center;
   padding: 15px 20px; /* Increased padding for a taller navbar */
-  background-color: #ffffff; /* White background */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  background-color: var(--surface);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border)fff; /* White background */
+  box-shadow: 0px 18px 40px var(--shadow-glass); /* Subtle shadow for depth */
   height: 70px; /* Increased height for a taller navbar */
 
   /* Stick to the top */
@@ -32,23 +34,23 @@
 /* Link styling */
 .Link {
   text-decoration: none; /* Remove underline */
-  color: #333; /* Default text color */
+  color: var(--text-main); /* Default text color */
   font-size: 1rem; /* Font size */
   font-weight: 500; /* Medium font weight */
   padding: 8px 12px; /* Padding for clickable area */
-  border-radius: 4px; /* Rounded corners */
+  border-radius: 16px; /* Rounded corners */
   transition: all 0.3s ease; /* Smooth transition for hover effect */
 }
 
 /* Hover effect for links */
 .Link:hover {
-  color: #7e57c2; /* Purple text color on hover */
-  background-color: #f3e5f5; /* Light purple background on hover */
+  color: var(--primary); /* Purple text color on hover */
+  background-color: var(--surface-hover); /* Light #4318ff background on hover */
 }
 
 /* Active link styling (optional) */
 .Link:active {
-  color: #4a148c; /* Darker purple text color when active */
+  color: var(--primary); /* Darker #4318ff text color when active */
 }
 
 /* Container for profile box */
@@ -69,8 +71,8 @@
 /* Box items (links) */
 .boxitem {
   text-decoration: none; /* Remove underline */
-  color: #333; /* Default text color */
-  border-radius: 4px; /* Rounded corners */
+  color: var(--text-main); /* Default text color */
+  border-radius: 16px; /* Rounded corners */
   transition: all 0.3s ease; /* Smooth transition for hover effect */
   padding: 4px;
   padding-left: 20px;
@@ -80,8 +82,8 @@
 
 /* Box item hover effect */
 .boxitem:hover {
-  color: #7e57c2; /* Purple text color on hover */
-  background-color: #f3e5f5;
+  color: var(--primary); /* Purple text color on hover */
+  background-color: var(--surface-hover);
 }
 
 /* Avatar container */

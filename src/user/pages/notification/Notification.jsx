@@ -8,12 +8,12 @@ const Notification = () => {
     const buttonStyle = {
         padding: "6px 12px",
         fontSize: "14px",
-        backgroundColor: "#7016c4", // Blue color
+        backgroundColor: "#4318ff", // Blue color
         color: "white",
         border: "none",
-        borderRadius: "4px",
+        borderRadius: '16px',
         cursor: "pointer",
-        boxShadow: "0px 0px 5px rgba(0, 0, 0, 0.2)", // Uniform shadow
+        boxShadow: '0px 18px 40px rgba(112, 144, 176, 0.12)', // Uniform shadow
         transition: "background-color 0.3s ease, box-shadow 0.3s ease",
         alignSelf: "flex-end", // Aligns button at the bottom
     };
@@ -142,7 +142,7 @@ const Notification = () => {
                 <p>No new notifications</p> // Display message if no new notifications are found
             ) : (
                 crimeData.map((notif) => (
-                    <div key={notif.id} style={{ padding: "0px 10px 10px 10px", border: "1px solid #ccc", marginBottom: "10px", borderRadius: "10px", boxShadow: "0px 0px 15px rgba(0, 0, 0, 0.1)" }}>
+                    <div key={notif.id} style={{ padding: "0px 10px 10px 10px", border: "1px solid #e2e8f0", marginBottom: "10px", borderRadius: '16px', boxShadow: '0px 18px 40px rgba(112, 144, 176, 0.12)' }}>
                         <p><strong>{notif.crime_subject || "Unknown Subject"}</strong></p>
                         <p>{notif.crime_details}</p>
                         <p style={{ fontSize: "12px", color: "gray" }}>

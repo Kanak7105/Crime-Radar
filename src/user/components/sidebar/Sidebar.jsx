@@ -51,7 +51,15 @@ const Sidebar = () => {
       </div> */}
 
       <div className={style.collapsebuttonbox}>
-        <Typography>Welcome!</Typography>
+        <Typography variant="h6" sx={{ 
+          fontWeight: 700, 
+          background: 'linear-gradient(135deg, var(--primary) 0%, #a855f7 100%)', 
+          WebkitBackgroundClip: 'text', 
+          WebkitTextFillColor: 'transparent',
+          letterSpacing: '1px'
+        }}>
+          Welcome!
+        </Typography>
         <Avatar alt="Profile" src={userData.user_photo} onClick={handleClick} className={style.avatar} />
       </div>
       <div className={style.link}>

@@ -9,12 +9,12 @@
     color: white;
     padding: 10px 20px;
     font-size: 1rem;
-    border-radius: 8px;
+    border-radius: 16px;
     text-transform: none;
     width: 200px;
     height: 200px;
   }
   
   .MuiButton-contained:hover {
-    background-color: #9c27b0; /* Lighter purple on hover */
+    background-color: var(--primary); /* Lighter #4318ff on hover */
   }

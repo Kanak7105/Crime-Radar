@@ -12,7 +12,7 @@ const CollapseButton = () => {
   return (
     <div>
         <Button variant='contained' label='collapse' onClick ={toggleSidrbar} className='butt1'
-            sx={{borderRadius:50, backgroundColor:'#6a1b9a'}}>{isCollapsed ? '>' : '<'}
+            sx={{borderRadius: 16, backgroundColor:'#4318ff'}}>{isCollapsed ? '>' : '<'}
         </Button>
     </div>
   )

@@ -9,11 +9,13 @@
   width: 250px; /* Fixed width for sidebar */
   height: 100vh; /* Full height */
   padding: 20px; /* Inner spacing */
-  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  box-shadow: 0px 18px 40px var(--shadow-glass); /* Subtle shadow */
   position: fixed; /* Fixed position */
   top: 0;
   left: 0;
-  background-color: #f7f7f7;
+  background-color: var(--surface);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border);
   z-index: 1; /* Ensure sidebar is above other content */
   box-sizing: border-box; /* Include padding and border in the element's total width */
 }
@@ -44,7 +46,7 @@
     height: auto; /* Auto height */
     position: relative; /* Relative position */
     padding: 10px;
-    box-shadow: none; /* Remove shadow */
+    box-shadow: 0px 18px 40px var(--shadow-glass); /* Remove shadow */
   }
 
   .main-content {

@@ -68,7 +68,7 @@
 //             className="icon"
 //             style={{
 //               backgroundColor: "rgba(128, 0, 128, 0.2)",
-//               color: "purple",
+//               color: "#4318ff",
 //             }}
 //           />
 //         ),

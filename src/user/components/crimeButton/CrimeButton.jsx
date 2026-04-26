@@ -13,7 +13,7 @@ const CrimeButton = () => {
 
   return (
     <div>
-        <Button variant='contained' sx={{backgroundColor:'#6a1b9a', borderRadius:'50%'}}className={styles.but1}  onClick={handleAddLocation}>
+        <Button variant='contained' sx={{backgroundColor:'#4318ff', borderRadius:'50%'}}className={styles.but1}  onClick={handleAddLocation}>
             ADD CRIME
         </Button>
     </div>

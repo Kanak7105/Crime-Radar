@@ -103,7 +103,7 @@ const NewOfficials = () => {
       return null;
     }
 
-    return data.path ? `https://symbkjfonsxphhlaifvm.supabase.co/storage/v1/object/public/CrimeMap/${data.path}` : null;
+    return data.path ? `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/CrimeMap/${data.path}` : null;
   };
 
   const handleSubmit = async () => {
@@ -186,17 +186,7 @@ const NewOfficials = () => {
               className={styles.inp1}
               value={name}
               onChange={(e) => setName(e.target.value)}
-              sx={{
-                '& .MuiOutlinedInput-root': {
-                  '& fieldset': { borderColor: 'gray' },
-                  '&:hover fieldset': { borderColor: '#7e57c2' },
-                  '&.Mui-focused fieldset': { borderColor: '#4a148c' },
-                },
-                '& .MuiInputLabel-root': {
-                  color: 'gray',
-                  '&.Mui-focused': { color: '#4a148c' },
-                },
-              }}
+
             />
 
             <TextField
@@ -206,17 +196,7 @@ const NewOfficials = () => {
               className={styles.inp1}
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              sx={{
-                '& .MuiOutlinedInput-root': {
-                  '& fieldset': { borderColor: 'gray' },
-                  '&:hover fieldset': { borderColor: '#7e57c2' },
-                  '&.Mui-focused fieldset': { borderColor: '#4a148c' },
-                },
-                '& .MuiInputLabel-root': {
-                  color: 'gray',
-                  '&.Mui-focused': { color: '#4a148c' },
-                },
-              }}
+
             />
 
             <TextField
@@ -230,17 +210,7 @@ const NewOfficials = () => {
                 if (value.length <= 10) setPhone(value);
               }}
               inputProps={{ maxLength: 10 }}
-              sx={{
-                '& .MuiOutlinedInput-root': {
-                  '& fieldset': { borderColor: 'gray' },
-                  '&:hover fieldset': { borderColor: '#7e57c2' },
-                  '&.Mui-focused fieldset': { borderColor: '#4a148c' },
-                },
-                '& .MuiInputLabel-root': {
-                  color: 'gray',
-                  '&.Mui-focused': { color: '#4a148c' },
-                },
-              }}
+
             />
 
             <TextField
@@ -260,17 +230,7 @@ const NewOfficials = () => {
                   </InputAdornment>
                 ),
               }}
-              sx={{
-                '& .MuiOutlinedInput-root': {
-                  '& fieldset': { borderColor: 'gray' },
-                  '&:hover fieldset': { borderColor: '#7e57c2' },
-                  '&.Mui-focused fieldset': { borderColor: '#4a148c' },
-                },
-                '& .MuiInputLabel-root': {
-                  color: 'gray',
-                  '&.Mui-focused': { color: '#4a148c' },
-                },
-              }}
+
             />
 
             <TextField
@@ -281,17 +241,7 @@ const NewOfficials = () => {
               className={styles.inp1}
               value={address}
               onChange={(e) => setAddress(e.target.value)}
-              sx={{
-                '& .MuiOutlinedInput-root': {
-                  '& fieldset': { borderColor: 'gray' },
-                  '&:hover fieldset': { borderColor: '#7e57c2' },
-                  '&.Mui-focused fieldset': { borderColor: '#4a148c' },
-                },
-                '& .MuiInputLabel-root': {
-                  color: 'gray',
-                  '&.Mui-focused': { color: '#4a148c' },
-                },
-              }}
+
             />
 
             <Button
@@ -300,7 +250,7 @@ const NewOfficials = () => {
               startIcon={<CloudUploadIcon />}
               fullWidth
               className={styles.inp1}
-              sx={{ backgroundColor: '#6a1b9a' }}
+
               disabled={loading} // Disable while loading
             >
               Upload Proof
@@ -313,7 +263,7 @@ const NewOfficials = () => {
               startIcon={<CloudUploadIcon />}
               fullWidth
               className={styles.inp1}
-              sx={{ backgroundColor: '#6a1b9a' }}
+
               disabled={loading} // Disable while loading
             >
               Upload Photo
@@ -325,7 +275,7 @@ const NewOfficials = () => {
               fullWidth
               className={styles.inp1}
               onClick={handleSubmit}
-              sx={{ backgroundColor: '#6a1b9a' }}
+
               disabled={loading} // Disable while loading
             >
               {loading ? 'Submitting...' : 'Sign Up'} {/* Show loading text */}

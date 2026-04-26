@@ -103,12 +103,12 @@ const Login = () => {
           sx={{
             '& .MuiOutlinedInput-root': {
               '& fieldset': { borderColor: 'gray' },
-              '&:hover fieldset': { borderColor: '#7e57c2' },
-              '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+              '&:hover fieldset': { borderColor: '#4318ff' },
+              '&.Mui-focused fieldset': { borderColor: '#4318ff' },
             },
             '& .MuiInputLabel-root': {
               color: 'gray',
-              '&.Mui-focused': { color: '#4a148c' },
+              '&.Mui-focused': { color: '#4318ff' },
             },
           }}
         />
@@ -125,12 +125,12 @@ const Login = () => {
           sx={{
             '& .MuiOutlinedInput-root': {
               '& fieldset': { borderColor: 'gray' },
-              '&:hover fieldset': { borderColor: '#7e57c2' },
-              '&.Mui-focused fieldset': { borderColor: '#4a148c' },
+              '&:hover fieldset': { borderColor: '#4318ff' },
+              '&.Mui-focused fieldset': { borderColor: '#4318ff' },
             },
             '& .MuiInputLabel-root': {
               color: 'gray',
-              '&.Mui-focused': { color: '#4a148c' },
+              '&.Mui-focused': { color: '#4318ff' },
             },
           }}
           InputProps={{
@@ -145,7 +145,7 @@ const Login = () => {
         />
       </div>
       <div className={styles.inp1}>
-        <Button variant="contained" fullWidth sx={{ backgroundColor: '#6a1b9a' }} onClick={handleLogin}>
+        <Button variant="contained" fullWidth sx={{ backgroundColor: '#4318ff' }} onClick={handleLogin}>
           Log In
         </Button>
       </div>

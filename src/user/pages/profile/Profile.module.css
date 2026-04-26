@@ -14,11 +14,11 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 2px solid #ccc; /* Purple border */
-  border-radius: 12px;
+  border: 2px solid #e2e8f0; /* Purple border */
+  border-radius: 16px;
   padding: 20px;
-  background-color: #faf5fc; /* Soft purple tint */
-  box-shadow: 0 4px 10px rgba(106, 27, 154, 0.2);
+  background-color: var(--surface-hover); /* Soft #4318ff tint */
+  box-shadow: 0px 18px 40px var(--shadow-glass);
   width: 200px;
   height: 200px;
   position: relative;
@@ -27,11 +27,11 @@
 /* Details column */
 .column2 {
   flex: 1;
-  border: 2px solid #ccc;
-  border-radius: 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
   padding: 40px;
-  background-color: #faf5fc;
-  box-shadow: 0 4px 10px rgba(106, 27, 154, 0.2);
+  background-color: var(--surface-hover);
+  box-shadow: 0px 18px 40px var(--shadow-glass);
 }
 
 /* Field styling */
@@ -42,25 +42,25 @@
 .field p {
   margin: 0;
   font-size: 18px;
-  color: #333;
+  color: var(--text-main);
 }
 
 /* Avatar styling */
 .avatar {
-  border: 3px solid #6a1b9a;
+  border: 3px solid var(--primary);
   border-radius: 50%;
 }
 
 /* Profile heading */
 h1 {
-  color: #6a1b9a;
+  color: var(--primary);
   text-align: center;
 
 }
 
 /* Details heading */
 h2 {
-  color: #6a1b9a;
+  color: var(--primary);
   text-align: center;
 
 }
@@ -68,7 +68,7 @@ h2 {
 /* Edit icon styling */
 .edit {
   position: absolute;
-  color: #6a1b9a;
+  color: var(--primary);
   transition: all 0.2s ease-in-out;
   top: 0;
   right: 0;
@@ -77,13 +77,13 @@ h2 {
 }
 
 .edit:hover {
-  color: #4a148c;
+  color: var(--primary);
 }
 
 /* Text styling inside details */
 .boxitem {
   font-size: 16px;
-  color: #4a148c;
+  color: var(--primary);
   font-weight: 500;
   padding: 8px 0;
 }

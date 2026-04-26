@@ -1,5 +1,5 @@
 .app.dark {
-  background-color: #111;
+  background-color: var(--bg-color);
   color: rgb(156, 156, 156);
 
   .chartGrid {
@@ -7,43 +7,43 @@
   }
 
   .table {
-    background-color: #111;
+    background-color: var(--bg-color);
 
     .tableCell {
-      color: gray;
+      color: var(--text-muted);
     }
   }
 
   .navbar {
-    color: #999;
-    border-color: #333;
+    color: var(--text-muted);
+    border-color: var(--text-main);
 
     .search {
-      border-color: gray;
+      border-color: var(--text-muted);
     }
   }
 
   .sidebar {
-    background-color: #111;
-    border-color: #333;
+    background-color: var(--bg-color);
+    border-color: var(--text-main);
 
     .top {
       .logo {
-        color: #999;
+        color: var(--text-muted);
       }
     }
     hr {
-      border-color: #333;
+      border-color: var(--text-main);
     }
 
     ul {
       li {
         &:hover {
-          background-color: #333;
+          background-color: var(--bg-color);
         }
 
         .icon {
-          color: #999;
+          color: var(--text-muted);
         }
       }
     }
@@ -51,13 +51,13 @@
 
   .datatable {
     .datagrid {
-      color: gray;
+      color: var(--text-muted);
       border: none;
 
       .viewButton,
       .deleteButton,
       .cellWithStatus {
-        color: gray;
+        color: var(--text-muted);
         border: none;
       }
     }
